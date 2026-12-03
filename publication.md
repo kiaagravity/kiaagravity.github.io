@@ -87,10 +87,6 @@ arXiv:2605.27090
 0. A.G. Abac, *et al.*, [GWTC-5.0: Population Properties of Merging Compact
 Objects](https://arxiv.org/abs/2605.27226), arXiv:2605.27226
 
-0. A.G. Abac, *et al.*, [GWTC-5.0: Constraints on the Cosmic Expansion Rate and
-Modified Gravitational-wave Propagation](https://arxiv.org/abs/2605.27227),
-arXiv:2605.27227
-
 0. A.G. Abac, *et al.*, [GWTC-4.0: Tests of General Relativity. III. Tests of
 the Remnants](https://arxiv.org/abs/2603.19021), arXiv:2603.19021
 
@@ -106,6 +102,10 @@ arXiv:2603.14168
 signals from unknown neutron stars in binary systems in the first part of the
 fourth LIGO-Virgo-KAGRA observing run](https://arxiv.org/abs/2511.16863),
 arXiv:2511.16863
+
+0. A.G. Abac, *et al.*, [GWTC-5.0: Constraints on the Cosmic Expansion Rate and
+Modified Gravitational-wave Propagation](https://arxiv.org/abs/2605.27227), *Astrophys. J. Lett.* (accepted),
+arXiv:2605.27227
 
 0. A.G. Abac, *et al.*, [GWTC-5.0: Observations from the Second Part of the
    Fourth LIGO-Virgo-KAGRA Observing Run and Updates to the Gravitational-Wave
