@@ -352,7 +352,7 @@ permalink: /member/
           <center>
           <p></p>
           <h5><b><a href="https://inspirehep.net/authors/2592240">Wenfan Feng</a> (冯文凡)</b></h5>
-          <p class="teamtitle"><small>Boya Fellow</small></p>
+          <p class="teamtitle"><small>长江大学</small></p>
           </center>
         </div>
       </div>
