@@ -15,6 +15,10 @@ kramdown:
     <button class="accordion-btn">&#9654; 2027: Regular Papers</button>
     <div class="accordion-content hidden" markdown="1">
 
+0. H. Guo, D. Liang, L.  Shao, [First-order self-force scalar-body interaction
+in the Kerr extreme mass ratio inspiral
+system](http://arxiv.org/abs/2612.14715), arXiv:2612.14715
+
 0. W.-F. Feng, Y. Huang, Z. Wang, H. Wang, R.-Y. Guan, Y. Yuan, Y. Wang, L.
 Shao, [Gravitational-wave tomography of the Galactic warp with double white
 dwarfs](https://arxiv.org/abs/2612.07661), arXiv:2612.07661
