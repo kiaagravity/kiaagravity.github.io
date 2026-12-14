@@ -120,10 +120,6 @@ arXiv:2605.27227
 Transient Catalog](https://arxiv.org/abs/2605.27225), *Astrophys. J. Lett.*
 (accepted), arXiv:2605.27225
 
-0. A.G. Abac, *et al.*, [Updated Upper Limits on the Isotropic
-Gravitational-Wave Background from LIGO, Virgo, and KAGRA Data through April
-2025](https://arxiv.org/abs/2608.23477), *Phys. Rev. D* (accepted), arXiv:2608.23477
-   
 0. A.G. Abac, *et al.*, [Searches for Binary Mergers with Sub-solar Mass
    Components in Data from the First Part of LIGO-Virgo-KAGRA's Fourth
 Observing Run](https://arxiv.org/abs/2605.05444), *Astrophys. J.* (accepted),
@@ -250,6 +246,11 @@ hacking](https://arxiv.org/abs/2602.01103), ICML (2026)
 《天文学进展》 44 (2026) 200
 
 0. 康亚城, 邵立晶, [GW231123：聆听宇宙深处的极端黑洞并合](http://mp.ihep.ac.cn/article/id/5768bc69-b11e-4add-b44a-52a116dc342e), 《现代物理知识》 38 (2026) 49
+
+0. 罗俊, 安海鹏, 边立功, 蔡荣根, 何建华, M.A.  Hendry, 洪文聪, 胡彬, 黄发朋, 姜思宇, 李恩坤, 刘玉孝, V.
+Milyukov, 梅健伟, 皮石, K. Postnov, M. Sasaki, 邵成刚, 邵立晶, 石常富, 孙烁, 王安忠, 王盼盼, 王赛, 王少江,
+鲜于中之, 杨桓, 杨涛, 张建东, 赵文, [天琴与基础物理](https://mp.weixin.qq.com/s/jfHbN5x6AdfxB8ZwQdoHlw),
+收编于《天琴空间引力波探测计划科学报告》, 科学出版社 (2026), p. 71
 {: reversed="reversed"}
   </div>
   
@@ -262,6 +263,10 @@ hacking](https://arxiv.org/abs/2602.01103), ICML (2026)
 0. A. Abac, *et al.*, [The Science of the Einstein
 Telescope](https://arxiv.org/abs/2503.12263), *J. Cosmol. Astropart. Phys.*  03
 (2026) 081
+
+0. A.G. Abac, *et al.*, [Updated Upper Limits on the Isotropic
+Gravitational-Wave Background from LIGO, Virgo, and KAGRA Data through April
+2025](https://arxiv.org/abs/2608.23477), *Phys. Rev. D* 114 (2026) 124031
 
 0. A.G. Abac, *et al.*, [GWTC-4.0: Searches for Gravitational-Wave Lensing
 Signatures](https://arxiv.org/abs/2512.16347), *Astrophys. J.* 1011 (2026) 240
