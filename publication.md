@@ -54,10 +54,6 @@ arXiv:2510.22573
 on Axion-Photon Coupling $g_\gamma$ from Neutron Star
 Observations](https://arxiv.org/abs/2506.07546), arXiv:2506.07546
 
-0. H. Guo, Y.S. Myung, L. Shao, [Extremal Scalarization of Charged Black Holes:
-Miransky Scaling across Reissner-Nordström
-Extremality](https://arxiv.org/abs/2609.20040), *Phys. Rev. D* (accepted), arXiv:2609.20040
-
 0. Z. Hu, L. Shao, [Probing an Intermediate-Mass Black Hole Companion of
 Sagittarius A* with Pulsar Timing](http://arxiv.org/abs/2607.24201), *Sci.
 China Phys. Mech. Astron.* (accepted), arXiv:2607.24201
@@ -77,6 +73,20 @@ Space](https://arxiv.org/abs/2604.20914),  *Sci. China Phys. Mech. Astron.* (acc
   <div class="accordion-item">
     <button class="accordion-btn">&nbsp; &#9655; Collaboration Papers</button>
     <div class="accordion-content hidden" markdown="1">
+
+0. A.G. Abac, *et al.*, [GWTC-6.0: Observations Up to the End of the Fourth
+LIGO-Virgo-KAGRA Observing Run](https://arxiv.org/abs/2612.23563),
+arXiv:2612.23563
+
+0. A.G. Abac, *et al.*, [Open Data from LIGO, Virgo, and KAGRA through the End
+of the Fourth Observing Run](https://arxiv.org/abs/2612.24172), arXiv:2612.24172
+
+0. A.G. Abac, *et al.*, [GWTC-6.0: Population Properties of Merging Compact
+Binaries](https://arxiv.org/abs/2612.23189), arXiv:2612.23189
+
+0. A.G. Abac, *et al.*, [GWTC-6: Constraints on the Cosmic Expansion Rate and
+Modified Gravitational-Wave Propagation](https://arxiv.org/abs/2612.23218),
+arXiv:2612.23218
 
 0. R.  Schödel, *et al.*, [Multi-epoch imaging observations of the Galactic
 Center with NIRCam and MIRI](https://arxiv.org/abs/2611.24110), arXiv:2611.24110
@@ -192,6 +202,10 @@ framework](https://arxiv.org/abs/2510.22137), *J. Cosmol. Astropart. Phys.* 05 (
 [Lightcurve Features of Magnetar-Powered Superluminous Supernovae with
 Gravitational-Wave Emission and High-Energy
 Leakage](https://arxiv.org/abs/2508.18940), *Res. Astron. Astrophys* 26 (2026) 035013
+
+0. H. Guo, Y.S. Myung, L. Shao, [Extremal Scalarization of Charged Black Holes:
+Miransky Scaling across Reissner-Nordström
+Extremality](https://arxiv.org/abs/2609.20040), *Phys. Rev. D*  114 (2026) L121503
 
 0. Z. Hu, D.D. Doneva, S.S. Yazadjiev, L. Shao, [Quasi-Normal Mode Ringing of
 Binary Black Hole Mergers in Scalar-Gauss-Bonnet
