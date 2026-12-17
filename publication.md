@@ -62,6 +62,10 @@ China Phys. Mech. Astron.* (accepted), arXiv:2607.24201
 Gravitational Wave Multiple Ringdown Modes in
 Space](https://arxiv.org/abs/2604.20914),  *Sci. China Phys. Mech. Astron.* (accepted), arXiv:2604.20914
 
+0. Y. Dong, K. Fu, X. Yang, Y. Liu, M. Li, L. Shao, Z. Wang, [Revealing the
+Emergent Learning Mechanisms of Critic Models in PPO for LLM Reinforcement
+Learning](TBA), ICLR (2027)
+
 0. 张泽, 胡泽昕, 许帆, 颜宇龙, 黄永锋, 来小禹, 李昂, 仝号, 周恩平, 陈列文, 程泉, 戴子高, 龚碧平, 
 夏铖君, 俞云伟, 袁业飞, 郑小平, 邵立晶, [用SKA探索基础物理与脉冲星物理](http://engine.scichina.com/doi/10.1360/SSPMA-2026-0510), 
 《中国科学：物理学 力学 天文学》, accepted
