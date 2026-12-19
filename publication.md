@@ -78,6 +78,14 @@ Learning](TBA), ICLR (2027)
     <button class="accordion-btn">&nbsp; &#9655; Collaboration Papers</button>
     <div class="accordion-content hidden" markdown="1">
 
+0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [GWTC-6.0: An
+   Introduction to Version 6.0 of the Gravitational-Wave Transient
+Catalog](https://arxiv.org/abs/2612.29073), arXiv:2612.29073
+
+0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [GWTC-6.0: Methods
+   for Identifying and Characterizing Gravitational-wave
+Transients](https://arxiv.org/abs/2612.29074), arXiv:2612.29074
+
 0. A.G. Abac, *et al.*, [GWTC-6.0: Observations Up to the End of the Fourth
 LIGO-Virgo-KAGRA Observing Run](https://arxiv.org/abs/2612.23563),
 arXiv:2612.23563
@@ -257,7 +265,8 @@ SKAO](https://arxiv.org/abs/2607.03078), in
 
 0. Y. Dong, K. Fu, H. Li, X. Zhu, Y. Liu, L. Shao, J. Ye, Z. Wang, [Probing
    RLVR training instability through the lens of objective-level
-hacking](https://arxiv.org/abs/2602.01103), ICML (2026)
+hacking](https://arxiv.org/abs/2602.01103), ICML 2026, in *Proceedings of
+Machine Learning Research* 306 (2026) 25788
 
 0. 赵乘辉, 李洪波, 邵立晶,
 [晶格化对白矮星振荡模式的影响](https://shao.cas.cn/twxjz/wzll/202602/202602yjlw/202606/P020260629397284584331.pdf),
