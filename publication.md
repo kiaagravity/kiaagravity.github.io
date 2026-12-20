@@ -110,10 +110,6 @@ Observing Run](https://arxiv.org/abs/2610.20276), arXiv:2610.20276
 0. A.G. Abac, *et al.*, [GWTC-5.0: Tests of General
 Relativity](https://arxiv.org/abs/2607.19293), arXiv:2607.19293
 
-0. A.G. Abac, *et al.*, [Open Data from LIGO, Virgo, and KAGRA through the
-Second Part of the Fourth Observing Run](https://arxiv.org/abs/2605.27090),
-arXiv:2605.27090
-
 0. A.G. Abac, *et al.*, [GWTC-5.0: Population Properties of Merging Compact
 Objects](https://arxiv.org/abs/2605.27226), arXiv:2605.27226
 
@@ -133,6 +129,9 @@ signals from unknown neutron stars in binary systems in the first part of the
 fourth LIGO-Virgo-KAGRA observing run](https://arxiv.org/abs/2511.16863),
 arXiv:2511.16863
 
+0. A.G. Abac, *et al.*, [Open Data from LIGO, Virgo, and KAGRA through the
+Second Part of the Fourth Observing Run](https://arxiv.org/abs/2605.27090), *Astrophys. J.* (accepted), arXiv:2605.27090
+
 0. A.G. Abac, *et al.*, [GWTC-5.0: Constraints on the Cosmic Expansion Rate and
 Modified Gravitational-wave Propagation](https://arxiv.org/abs/2605.27227), *Astrophys. J. Lett.* (accepted),
 arXiv:2605.27227
@@ -144,7 +143,7 @@ Transient Catalog](https://arxiv.org/abs/2605.27225), *Astrophys. J. Lett.*
 
 0. A.G. Abac, *et al.*, [Searches for Binary Mergers with Sub-solar Mass
    Components in Data from the First Part of LIGO-Virgo-KAGRA's Fourth
-Observing Run](https://arxiv.org/abs/2605.05444), *Astrophys. J.* (accepted),
+Observing Run](https://arxiv.org/abs/2605.05444), *Astrophys. J. Lett.* (accepted),
 arXiv:2605.05444
 
 0. A.G. Abac, *et al.*, [GWTC-5.0: Methods for Identifying and Characterizing
