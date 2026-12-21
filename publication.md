@@ -56,11 +56,12 @@ Observations](https://arxiv.org/abs/2506.07546), arXiv:2506.07546
 
 0. Z. Hu, L. Shao, [Probing an Intermediate-Mass Black Hole Companion of
 Sagittarius A* with Pulsar Timing](http://arxiv.org/abs/2607.24201), *Sci.
-China Phys. Mech. Astron.* (accepted), arXiv:2607.24201
+China Phys. Mech. Astron.* 70 (2027) 239511
 
 0. Z. Wang, H. Wang, Y. Yang, Y. Dong, H.-T. Wang, Y.-M. Hu, L. Shao, [Cracking
 Gravitational Wave Multiple Ringdown Modes in
-Space](https://arxiv.org/abs/2604.20914),  *Sci. China Phys. Mech. Astron.* (accepted), arXiv:2604.20914
+Space](https://arxiv.org/abs/2604.20914),  *Sci. China Phys. Mech. Astron.* 70
+(2027) 229511
 
 0. Y. Dong, K. Fu, X. Yang, Y. Liu, M. Li, L. Shao, Z. Wang, [Revealing the
 Emergent Learning Mechanisms of Critic Models in PPO for LLM Reinforcement
