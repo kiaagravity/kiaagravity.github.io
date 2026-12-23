@@ -79,11 +79,16 @@ Learning](TBA), ICLR (2027)
     <button class="accordion-btn">&nbsp; &#9655; Collaboration Papers</button>
     <div class="accordion-content hidden" markdown="1">
 
-0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [GWTC-6.0: An
+0. A.G. Abac, *et al.*, [Directional Search
+for Persistent Gravitational Waves: Updated Results from the Fourth Observing
+Run of the LIGO-Virgo-KAGRA Collaboration Using Data from April 2024 to April
+2025](https://arxiv.org/abs/2612.32267), arXiv:2612.32267
+
+0. A.G. Abac, *et al.*, [GWTC-6.0: An
    Introduction to Version 6.0 of the Gravitational-Wave Transient
 Catalog](https://arxiv.org/abs/2612.29073), arXiv:2612.29073
 
-0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [GWTC-6.0: Methods
+0. A.G. Abac, *et al.*, [GWTC-6.0: Methods
    for Identifying and Characterizing Gravitational-wave
 Transients](https://arxiv.org/abs/2612.29074), arXiv:2612.29074
 
