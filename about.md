@@ -54,6 +54,11 @@ article](https://kiaagravity.github.io/assets/postdoc) and contact [Dr. Lijing
 Shao](https://friendshao.github.io/)!
 
 <figure>   
+<img src="/assets/group/group_meeting_Dec24_2026.png" style="width:100%">                 
+<figcaption><font color="grey"><b>Group meeting on December 24, 2026.</b></font></figcaption>
+</figure>
+
+<figure>   
 <img src="/assets/group/Group_meeting_Jun4_2026.jpg" style="width:100%">                 
 <figcaption><font color="grey"><b>Group meeting on June 4, 2026.</b></font></figcaption>
 </figure>

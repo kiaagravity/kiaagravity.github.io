@@ -15,6 +15,12 @@ kramdown:
     <button class="accordion-btn">&#9654; 2027: Regular Papers</button>
     <div class="accordion-content hidden" markdown="1">
 
+0. Z. Wang, J. Zhao, L.  Shao, [Weighing Models with Gravitational Waves under
+Prior Uncertainty](http://arxiv.org/abs/TBA), arXiv:TBA
+
+0. Z. Wang, J. Zhao, L.  Shao, [Fractional Bayes Factor in Gravitational-Wave
+Model Comparisons](http://arxiv.org/abs/TBA), arXiv:TBA
+
 0. H. Guo, D. Liang, L.  Shao, [First-order self-force scalar-body interaction
 in the Kerr extreme mass ratio inspiral
 system](http://arxiv.org/abs/2612.14715), arXiv:2612.14715
