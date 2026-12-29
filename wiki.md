@@ -24,7 +24,7 @@ tr:nth-child(odd) {
 
 ## Group Meeting
 
-**Chair**: Yacheng Kang (康亚城)
+**Chair**: Ze Zhang (张泽)
 
 Group meeting provides a friendly environment to interact with group members or
 visiting scholars.  It also brings the opportunity to broaden views in science,
@@ -33,7 +33,7 @@ scientifically sound presentations, even to develop close collaborations via
 inspiring discussions. 
 
 - Our group meetings take place in the <b>Shuqi Meeting Room</b> at
-PKU-KIAA. The time is fixed to <b>Thursdays 9:00—11:30</b>.
+PKU-KIAA. The time is fixed to <b>TBD</b>.
 
 - In each group meeting, one or two science talks will be presented. It is
 suggested to speak English whenever there are foreigners in the audience.
