@@ -125,9 +125,6 @@ Relativity](https://arxiv.org/abs/2607.19293), arXiv:2607.19293
 0. A.G. Abac, *et al.*, [GWTC-5.0: Population Properties of Merging Compact
 Objects](https://arxiv.org/abs/2605.27226), arXiv:2605.27226
 
-0. A.G. Abac, *et al.*, [GWTC-4.0: Tests of General Relativity. III. Tests of
-the Remnants](https://arxiv.org/abs/2603.19021), arXiv:2603.19021
-
 0. A.G. Abac, *et al.*, [GWTC-4.0: Tests of General Relativity. I. Overview and
 General Tests](https://arxiv.org/abs/2603.19019), arXiv:2603.19019
 
@@ -140,6 +137,9 @@ arXiv:2603.14168
 signals from unknown neutron stars in binary systems in the first part of the
 fourth LIGO-Virgo-KAGRA observing run](https://arxiv.org/abs/2511.16863),
 arXiv:2511.16863
+
+0. A.G. Abac, *et al.*, [GWTC-4.0: Tests of General Relativity. III. Tests of
+the Remnants](https://arxiv.org/abs/2603.19021), *Astrophys. J. Lett.* (accepted), arXiv:2603.19021
 
 0. A.G. Abac, *et al.*, [Open Data from LIGO, Virgo, and KAGRA through the
 Second Part of the Fourth Observing Run](https://arxiv.org/abs/2605.27090), *Astrophys. J.* (accepted), arXiv:2605.27090
@@ -165,9 +165,6 @@ J. Lett.* (accepted), arXiv:2605.27224
 0. A.G. Abac, *et al.*, [GWTC-5.0: An Introduction to Version 5.0 of the
 Gravitational-Wave Transient Catalog](https://arxiv.org/abs/2605.27223), *Astrophys. J. Lett.* (accepted),
 arXiv:2605.27223
-
-0. A.G. Abac, *et al.*, [GWTC-4.0: Tests of General Relativity. II.
-Parameterized Tests](https://arxiv.org/abs/2603.19020), *Astrophys. J. Lett.* (accepted), arXiv:2603.19020
 {: reversed="reversed"}    
   </div>
 
@@ -301,6 +298,9 @@ Milyukov, 梅健伟, 皮石, K. Postnov, M. Sasaki, 邵成刚, 邵立晶, 石常
 0. A. Abac, *et al.*, [The Science of the Einstein
 Telescope](https://arxiv.org/abs/2503.12263), *J. Cosmol. Astropart. Phys.*  03
 (2026) 081
+
+0. A.G. Abac, *et al.*, [GWTC-4.0: Tests of General Relativity. II.
+Parameterized Tests](https://arxiv.org/abs/2603.19020), *Astrophys. J. Lett.* 1013 (2026) L30
 
 0. A.G. Abac, *et al.*, [Updated Upper Limits on the Isotropic
 Gravitational-Wave Background from LIGO, Virgo, and KAGRA Data through April
