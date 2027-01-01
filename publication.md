@@ -15,6 +15,10 @@ kramdown:
     <button class="accordion-btn">&#9654; 2027: Regular Papers</button>
     <div class="accordion-content hidden" markdown="1">
 
+0. C. Yu, S. Kazempour, S. Sun, Z. He, H. Wang, L. Shao, [Gravitational Wave
+   Echoes from Dyonic Black Holes in Non-Linear
+Electrodynamics](https://arxiv.org/abs/2612.50791), arXiv:2612.50791
+
 0. Z. Wang, J. Zhao, L.  Shao, [Weighing Models with Gravitational Waves under
 Prior Uncertainty](http://arxiv.org/abs/2612.40906), arXiv:2612.40906
 
